@@ -133,7 +133,7 @@ p {
 }
 
 .mu {
-    color: #e5efff;
+    color: #000000;
     font-size: 14px;
 }
 
@@ -308,4 +308,5 @@ summary {
         padding: 8px 14px;
         font-size: 14px
     }
+
 }
